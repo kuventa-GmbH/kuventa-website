@@ -16,9 +16,11 @@ Hosting
 
 GoatCounter läuft als eigenständiger Dienst auf der zentralen Kuventa Infrastruktur.
 
-Beispiel:
+Endpunkt:
 
-analytics.kuventa.de
+analytics.kuventa.cloud (analytics.kuventa.de hat keinen DNS-Eintrag, Stand 01.12.2026).
+kuventa.de setzt den Host vor jeden Pfad (`window.goatcounter.path`), damit die Seiten im
+selben Dashboard von copilot getrennt erscheinen: `kuventa.de/kubo/` statt `/kubo/`.
 
 Der Dienst ist über HTTPS erreichbar.
 
@@ -33,9 +35,9 @@ Alle Webseiten erhalten das GoatCounter JavaScript im globalen Layout.
 Beispiel:
 
 <script
-    data-goatcounter="https://analytics.kuventa.de/count"
+    data-goatcounter="https://analytics.kuventa.cloud/count"
     async
-    src="https://analytics.kuventa.de/count.js">
+    src="https://analytics.kuventa.cloud/count.js">
 </script>
 
 Das Skript wird möglichst kurz vor dem schließenden </body> eingebunden.
@@ -52,9 +54,9 @@ Empfohlene Variante:
 
 {% if jekyll.environment == "production" %}
 <script
-    data-goatcounter="https://analytics.kuventa.de/count"
+    data-goatcounter="https://analytics.kuventa.cloud/count"
     async
-    src="https://analytics.kuventa.de/count.js">
+    src="https://analytics.kuventa.cloud/count.js">
 </script>
 {% endif %}
 

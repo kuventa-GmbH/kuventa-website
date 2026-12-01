@@ -40,10 +40,15 @@
       });
     </script>
     {% if jekyll.environment == "production" %}
+    <!-- analytics.kuventa.de hat keinen DNS-Eintrag. Bis dahin über analytics.kuventa.cloud
+         zählen und den Host vor den Pfad setzen, damit kuventa.de getrennt von copilot sichtbar ist. -->
+    <script>
+      window.goatcounter = { path: function (p) { return location.host + p; } };
+    </script>
     <script
-        data-goatcounter="https://analytics.kuventa.de/count"
+        data-goatcounter="https://analytics.kuventa.cloud/count"
         async
-        src="https://analytics.kuventa.de/count.js">
+        src="https://analytics.kuventa.cloud/count.js">
     </script>
     {% endif %}
   </body>
