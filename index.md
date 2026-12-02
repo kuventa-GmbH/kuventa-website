@@ -91,7 +91,6 @@ permalink: /
         <p>Der MCP-Server, den ich gebaut habe, weil ich dieselben OneIM-Fragen nicht in jedem Projekt neu von Hand beantworten wollte. Jede Frage, eine belegte Antwort, in unter 60 Sekunden. On-Prem, standardmäßig read-only.</p>
         <div class="actions" style="margin-top: auto;">
           <a class="btn btn-primary" href="{% include helpers/internal-href.html path='/kubo/' %}" data-goatcounter-click="feature/mcp">kubo ansehen</a>
-          <a class="btn btn-cta-secondary" href="https://copilot.kuventa.de" data-goatcounter-click="navigation/demo">Live-Demo testen</a>
         </div>
       </div>
     </div>
@@ -175,7 +174,6 @@ permalink: /
     </div>
     <div class="actions center js-anim" data-anim="animate__fadeInUp" data-once="true" style="margin-top: 28px;">
       <a class="btn btn-primary" href="{% include helpers/internal-href.html path='/kubo/' %}" data-goatcounter-click="feature/mcp">Zur kubo-Produktseite</a>
-      <a class="btn btn-cta-secondary" href="https://copilot.kuventa.de" data-goatcounter-click="navigation/demo">Live-Demo (ohne Anmeldung)</a>
     </div>
   </div>
 </section>
